@@ -1,0 +1,9 @@
+# Mark large/binary assets (no Git LFS — checkpoint is ~24 MB, under GitHub's 100 MB limit)
+*.ckpt binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tif binary
+*.tiff binary
+*.bmp binary
+*.gif binary

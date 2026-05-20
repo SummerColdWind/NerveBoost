@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nerveboost"
+version = "1.0.0"
+description = "Corneal confocal microscopy nerve image enhancement"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "lightning>=2.0",
+    "opencv-python>=4.8",
+    "numpy>=1.24",
+    "tqdm>=4.66",
+]
+
+[project.urls]
+Repository = "https://github.com/SummerColdWind/NerveBoost"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nerveboost*"]
