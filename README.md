@@ -2,6 +2,12 @@
 
 **NerveBoost** is a deep learning framework for denoising and contrast enhancement of corneal confocal microscopy (CCM) nerve images. It uses anatomical nerve masks as weak supervision and a composite loss that encodes region-specific weighting, gradient consistency, background smoothness, and nerve–stroma contrast.
 
+| Original | Enhanced |
+|:--------:|:--------:|
+| ![Input](examples/images/sample_04.jpg) | ![Output](examples/outputs/sample_04.jpg) |
+
+*Example: `examples/images/sample_04.jpg` → model output. More pairs in `examples/outputs/`.*
+
 ## Features
 
 - U-Net backbone with instance-normalized residual blocks
@@ -28,7 +34,7 @@ pip install -e .
 
 ## Quick start (inference)
 
-Pre-trained weights are in `weights/nerveboost.ckpt`. Example inputs are in `examples/images/`.
+Pre-trained weights are in `weights/nerveboost.ckpt`. Example inputs are in `examples/images/`; corresponding enhanced results are in `examples/outputs/`.
 
 ```bash
 # Single image
