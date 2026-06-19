@@ -109,7 +109,7 @@ Images under `examples/images/` are de-identified CCM samples for demonstration 
 
 ## Citation
 
-If you use NerveBoost in academic work, please cite the associated Biomedical Optics Express manuscript (link to be added upon publication).
+> Qincheng Qiao and Xinguo Hou, "Anatomy-guided weakly supervised learning framework for corneal nerve image denoising and enhancement," Biomed. Opt. Express 17, 3747-3762 (2026)
 
 ## License
 
